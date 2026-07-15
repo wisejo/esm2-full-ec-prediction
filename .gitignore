@@ -1,0 +1,33 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*
+*secret*
+*api_key*
+.codex/
+.openai/
+
+# Private or generated data
+data/
+checkpoints/
+outputs/
+logs/
+*.pt
+*.pth
+*predictions*.csv
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store

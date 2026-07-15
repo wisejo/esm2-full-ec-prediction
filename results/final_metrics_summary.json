@@ -1,0 +1,36 @@
+{
+  "run_name": "level4_transformer_head_cap100_s1234",
+  "seed": 1234,
+  "best_epoch": 8,
+  "stopped_epoch": 12,
+  "checkpoint_selection_metric": "validation known-vocabulary micro F1",
+  "threshold_policy": {
+    "type": "per-label with global fallback and top-1 fallback",
+    "global_threshold": 0.9,
+    "individually_tuned_labels": 496,
+    "minimum_validation_positives": 10
+  },
+  "validation_full_label_metrics": {
+    "micro_f1": 0.9390538557073501,
+    "macro_f1": 0.7599717182566089,
+    "sample_f1": 0.9533595274071646,
+    "exact_match": 0.9235729281215636
+  },
+  "test_full_label_metrics": {
+    "micro_f1": 0.9343845027593197,
+    "macro_f1": 0.7501219830382946,
+    "sample_f1": 0.9504625408680487,
+    "exact_match": 0.9191242627211836,
+    "true_positives": 20741,
+    "false_positives": 2104,
+    "false_negatives": 809,
+    "average_predicted_labels": 1.1419074277716685
+  },
+  "test_known_vocabulary_metrics": {
+    "micro_f1": 0.9383794055105642,
+    "macro_f1_supported_labels": 0.8081389838281416,
+    "sample_f1": 0.9506174943819965,
+    "subset_accuracy": 0.9194741577526742,
+    "hamming_loss": 0.00002559382561171498
+  }
+}

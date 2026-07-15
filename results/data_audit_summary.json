@@ -1,0 +1,21 @@
+{
+  "raw_rows": 291538,
+  "raw_unique_ids": 238346,
+  "accepted_complete_numeric_ec_rows": 290119,
+  "rejected_provisional_or_invalid_rows": 1419,
+  "raw_sha256": "fcd14e264f78c70652c59db812c819fbdc78551626503a7772b8003408ee0d8b",
+  "split_sizes": {
+    "train": 160047,
+    "validation": 20006,
+    "test": 20006
+  },
+  "train_vocabulary_size": 5320,
+  "validation_unseen_labels": 179,
+  "validation_unseen_annotations": 192,
+  "test_unseen_labels": 184,
+  "test_unseen_annotations": 189,
+  "id_overlap_between_splits": 0,
+  "exact_sequence_overlap_between_splits": 0,
+  "sequence_length_range": [50, 1024],
+  "test_used_for_selection": false
+}
